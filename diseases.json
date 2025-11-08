@@ -1,0 +1,14 @@
+{
+  "Flu": {
+    "symptoms":["fever","cough","fatigue","headache","body ache","cold"],
+    "medicines":[{"name":"Paracetamol","dosage":"500mg twice a day","desc":"Reduces fever"},{"name":"Oseltamivir","dosage":"75mg twice a day","desc":"Antiviral"}]
+  },
+  "Malaria": {
+    "symptoms":["fever","chills","sweating","nausea","vomiting"],
+    "medicines":[{"name":"Chloroquine","dosage":"500mg daily","desc":"Antimalarial"}]
+  },
+  "Migraine": {
+    "symptoms":["headache","nausea","sensitivity to light"],
+    "medicines":[{"name":"Ibuprofen","dosage":"400mg as needed","desc":"Pain reliever"}]
+  }
+}

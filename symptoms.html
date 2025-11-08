@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Select Symptoms | eRx-CDS</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<header>
+  <div class="logo">eRx-CDS</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="symptoms.html">Symptoms</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+<section class="form-section">
+  <h2>Select Your Symptoms and Severity</h2>
+  <form id="symptomForm">
+    <div class="demographic-inputs" style="display: flex; gap: 20px; margin-bottom: 2rem;">
+        <div style="flex: 1;">
+            <label for="ageGroup" style="font-weight: 500; display: block; margin-bottom: 5px;">Age Group</label>
+            <select id="ageGroup" name="ageGroup" required style="width: 100%; padding: 10px; border-radius: 6px; border: 1px solid #CCC;">
+                <option value="">-- Select Age Group --</option>
+                <option value="child">0 - 12 (Child)</option>
+                <option value="teen">13 - 17 (Teen)</option>
+                <option value="adult">18 - 45 (Adult)</option>
+                <option value="middleAge">46 - 65 (Middle Age)</option>
+                <option value="senior">66+ (Senior)</option>
+            </select>
+        </div>
+        <div style="flex: 1;">
+            <label for="gender" style="font-weight: 500; display: block; margin-bottom: 5px;">Gender</label>
+            <select id="gender" name="gender" required style="width: 100%; padding: 10px; border-radius: 6px; border: 1px solid #CCC;">
+                <option value="">-- Select Gender --</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other / Prefer not to say</option>
+            </select>
+        </div>
+    </div>
+    
+    <div style="margin-bottom: 2rem;">
+        <label for="knownConditions" style="font-weight: 500; display: block; margin-bottom: 5px;">
+            Known Conditions / Allergies (e.g., Severe Liver Disease, Penicillin Allergy, Stomach Ulcers)
+        </label>
+        <input type="text" id="knownConditions" name="knownConditions" placeholder="Enter comma-separated conditions/allergies (optional)" 
+               style="width: 100%; padding: 10px; border-radius: 6px; border: 1px solid #CCC;">
+    </div>
+    <div class="category-filters" style="margin-bottom: 1.5rem; display: flex; flex-wrap: wrap; gap: 8px;">
+        <button type="button" class="btn secondary-cta filter-btn active-filter" data-category="all">All Systems</button>
+        <button type="button" class="btn secondary-cta filter-btn" data-category="general">General</button>
+        <button type="button" class="btn secondary-cta filter-btn" data-category="respiratory">Respiratory</button>
+        <button type="button" class="btn secondary-cta filter-btn" data-category="gastrointestinal">Digestive</button>
+        <button type="button" class="btn secondary-cta filter-btn" data-category="neurological">Neurological</button>
+        <button type="button" class="btn secondary-cta filter-btn" data-category="cardiovascular">Heart</button>
+        <button type="button" class="btn secondary-cta filter-btn" data-category="musculoskeletal">Muscle/Joint</button>
+        <button type="button" class="btn secondary-cta filter-btn" data-category="dermatological">Skin</button>
+        <button type="button" class="btn secondary-cta filter-btn" data-category="other">Other</button>
+    </div>
+
+    <div class="input-filter-bar">
+        <input type="text" id="symptomFilter" placeholder="Type to search symptoms..." />
+    </div>
+    <div class="symptom-options">
+      </div>
+    <button type="submit" class="btn">Check Diseases</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2025 eRx-CDS. All rights reserved.</p>
+</footer>
+</body>
+</html>
